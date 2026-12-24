@@ -20,9 +20,9 @@ Run "make" to compile all files into a file named "libftprintf.a"
 Run "cc main.c libftprintf.a" to compile into an executable a.out file
 
 ## Resources
-https://42-cursus.gitbook.io/guide/1-rank-01/ft_printf
-https://github.com/mcombeau/ft_printf
-https://www.youtube.com/watch?v=Hb2m7htiKWM
+https://42-cursus.gitbook.io/guide/1-rank-01/ft_printf \
+https://github.com/mcombeau/ft_printf  
+https://www.youtube.com/watch?v=Hb2m7htiKWM \
 ChatGPT was used to test edge cases
 
 ## How it works
